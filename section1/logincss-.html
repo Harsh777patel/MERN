@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+
+    <style>
+
+        *{
+            font-family: Roboto;
+        }
+
+        body {
+            margin: 0;
+            background-image: url('https://png.pngtree.com/background/20220723/original/pngtree-background-biru-keren-dan-kosong-abstract-untuk-template-desain-powerpoint-ppt-picture-image_1738466.jpg');
+            background-color: #f3d9d9;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+        }
+
+        .login-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* border: 10px red dotted; */
+
+        }
+
+        .form {
+            display:  flex;
+            flex-direction: column;
+        }
+
+        .text-input{
+            width: 300px;
+            padding: 10px 10px;
+            border-radius: 5px;
+            border: 1px solid black;
+            margin-bottom: 20px;
+            margin-top: 5px;
+        }
+
+        .submit-btn{
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+    <div class="login-card">
+        <h1>Sign-up Form</h1>
+
+        <form class="form">
+
+            <label> Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required class="text-input">
+            <label>Email</label>
+            <input type="email" id="name" name="email" placeholder="Enter your email" required class="text-input">
+            <label>Password</label>
+            <input type="password" id="name" name="password" placeholder="Enter your password" required class="text-input">
+            <button class="submit-btn">
+                Submit
+            </button>
+        </form>
+    </div>
+
+</body>
+
+</html>

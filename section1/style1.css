@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #250101;
+  color: white;
+}
+
+header {
+  background-color: #1f1f1f;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.grid{
+  display: grid;
+  display: flex;
+  justify-items: center;
+  height:screen 
+  background:cover
+}
+
+
+.title{
+  display: flex;
+  flex-direction: column;
+}
+
+.media{
+  height: 400px;
+  width: 400px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #be1111;
+}
+
+nav a {
+  color: #ccc;
+  margin-left: 50px;
+  text-decoration:underline;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: white;
+}
+
+main {
+  padding: 30px;
+}
+
+.featured video {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 8px;
+  border-radius: 10px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.video-grid {
+  margin-top: 40px;
+  font-weight: bold;
+}
+
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+  
+}
+
+.videocard {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.videocard img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+footer {
+  background-color: #1f1f1f;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+} 
